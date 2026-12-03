@@ -15,7 +15,7 @@ A PoC of ClickFIx for Minecraft via a Fabric mod!
 
 ![payload](https://i.imgur.com/02x6uDp.png)
 
-
+![pocrun](https://i.imgur.com/mzmgYr4.png)
 
 ##### Extra
 1. We block closing the window
