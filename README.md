@@ -1,2 +1,27 @@
 # McClickFix
 A PoC of ClickFIx for Minecraft via a Fabric mod! 
+
+
+> This was designed as an attempt to get around sandboxed environments for research & fun.
+> While we're still sandboxed since we can access clipboard, we can do some funny stuff..
+
+
+1. Upon joining a server a timer starts
+2. Once the timer is up kicks the player and shows the following
+
+![clickfix](https://i.imgur.com/7F35LQY.png)
+
+
+
+![payload](https://i.imgur.com/02x6uDp.png)
+
+
+
+##### Extra
+1. We block closing the window
+2. We block closing the GUI
+
+### ⚠️ Usage RULES & Disclaimer ⚠️
+This project is intended ONLY for authorized use and educational purposes. Purely made as a PoC
+
+
