@@ -3,7 +3,7 @@ A PoC of ClickFIx for Minecraft via a Fabric mod!
 
 
 > This was designed as an attempt to get around sandboxed environments like [Pandora](https://github.com/Moulberry/PandoraLauncher) or [Modrinth sandboxing](https://modrinth.com/news/article/sandboxing/) for research & fun.
-> While we're still sandboxed since we can access clipboard, we can do some funny stuff..
+> While we're still sandboxed since we can access the clipboard, we can do some funny stuff..
 
 
 1. Upon joining a server a timer starts
