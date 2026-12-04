@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "mcclickfix",
+	"version": "${version}",
+	"name": "McClickFix",
+	"description": "PoC of ClickFix in Minecraft via a mod!",
+	"authors": [
+		"QurtiDev"
+	],
+	"contact": {
+		"homepage": "https://github.com/QurtiDev"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mcclickfix/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"qurti.dev.McClickFix"
+		],
+		"client": [
+			"qurti.dev.ClickFixMod"
+		]
+	},
+	"mixins": [
+		"mcclickfix.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
