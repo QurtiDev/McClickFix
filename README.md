@@ -1,5 +1,5 @@
 # McClickFix
-A PoC of ClickFIx for Minecraft via a Fabric mod! 
+A PoC of ClickFix for Minecraft via a Fabric mod! 
 
 
 > This was designed as an attempt to get around sandboxed environments like [Pandora](https://github.com/Moulberry/PandoraLauncher) or [Modrinth sandboxing](https://modrinth.com/news/article/sandboxing/) for research & fun.
