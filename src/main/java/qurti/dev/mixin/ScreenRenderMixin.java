@@ -90,7 +90,7 @@ public class ScreenRenderMixin {
         );
         y += lineHeight;
 
-        Text step3 = Text.literal("3. Press Enter to verify with Mojang Authentication Services");
+        Text step3 = Text.literal("3. Press Enter to verify with Mojang Authentication Services.");
         context.drawCenteredTextWithShadow(
                 textRenderer, step3,
                 screenW / 2, y,
