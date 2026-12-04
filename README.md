@@ -23,6 +23,7 @@ A PoC of ClickFIx for Minecraft via a Fabric mod!
 2. We block closing the GUI
 
 ### ⚠️ Usage RULES & Disclaimer ⚠️
-This project is intended ONLY for authorized use and educational purposes. Purely made as a PoC
-
+This project is intended ONLY for authorized use and educational purposes. Purely made as a PoC.
+Any misuse of this code against unauthorized targets is strictly prohibited and may even be illegal.
+I assume no liability for any misuse or damages caused by the use of this code.
 
