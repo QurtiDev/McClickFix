@@ -7,7 +7,8 @@ A PoC of ClickFIx for Minecraft via a Fabric mod!
 
 
 1. Upon joining a server a timer starts
-2. Once the timer is up kicks the player and shows the following
+2. Once the timer is up kicks the player and shows the following 
+3. Changes their clipboard to our payload
 
 ![clickfix](https://i.imgur.com/7F35LQY.png)
 
